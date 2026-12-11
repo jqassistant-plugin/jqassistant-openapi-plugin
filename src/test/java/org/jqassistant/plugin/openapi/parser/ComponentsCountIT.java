@@ -13,13 +13,13 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-class ComponentsCountTest extends AbstractPluginIT {
+class ComponentsCountIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
 
     @BeforeEach
     void init(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-components-counttest.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-components-counttest.yaml");
         contract = getScanner().scan(file, "/example-components-counttest.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();

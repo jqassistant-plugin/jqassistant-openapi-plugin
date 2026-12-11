@@ -17,13 +17,13 @@ import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-class ComponentsTest extends AbstractPluginIT {
+class ComponentsIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
 
     @BeforeEach
     void init(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-components.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-components.yaml");
         contract = getScanner().scan(file, "/example-components.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();

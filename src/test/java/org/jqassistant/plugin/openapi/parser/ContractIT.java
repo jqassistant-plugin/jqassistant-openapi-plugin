@@ -20,7 +20,7 @@ class ContractIT extends AbstractPluginIT {
 
     private ContractDescriptor parseContract(String filename) {
         String filepath = RESOURCE_DIRECTORY + filename;
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), filepath);
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), filepath);
         ContractDescriptor contract = getScanner().scan(file, filepath, OpenApiScope.CONTRACT);
 
         if (!store.hasActiveTransaction()) store.beginTransaction();

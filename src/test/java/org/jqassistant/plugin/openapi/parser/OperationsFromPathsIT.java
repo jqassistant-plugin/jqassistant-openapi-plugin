@@ -13,14 +13,14 @@ import java.util.List;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.fail;
 
-class OperationsFromPathsTest extends AbstractPluginIT {
+class OperationsFromPathsIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
     List<PathItemDescriptor> paths;
 
     @BeforeEach
     void init(){
-        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-paths-operations.yaml");
+        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-paths-operations.yaml");
         contract = getScanner().scan(testFile, "/example-paths-operations.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();

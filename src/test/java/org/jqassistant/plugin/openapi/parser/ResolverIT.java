@@ -11,9 +11,10 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.*;
 import static org.junit.Assert.assertThrows;
 
-class ResolverTest extends AbstractPluginIT {
+class ResolverIT extends AbstractPluginIT {
 
-    Resolver resolver;
+    private Resolver resolver;
+
     @BeforeEach
     void init(){
         store.beginTransaction();
