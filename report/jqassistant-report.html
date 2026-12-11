@@ -4,7 +4,7 @@
         <title>jQAssistant Report</title>
     </head>
     <body>
-        <script type="text/javascript" xmlns:tns="http://schema.jqassistant.org/report/v2.9">
+        <script type="text/javascript" xmlns:tns="http://schema.jqassistant.org/report/v2.10">
             function getResultElement(id) {
                 return document.getElementById('resultOf' + id);
             }
@@ -55,7 +55,7 @@
                 font-family:'Open Sans', sans-serif;
                 line-height:1.5;
                 color:#3d3a37;
-                background-color:#FFFCF0
+                background-color:#FFFCF0;
                 overflow: auto;
                 width:80%
             }
@@ -68,18 +68,22 @@
                 margin: 0;
             }
 
+            h3 {
+                margin-bottom: 0;
+            }
+
+            h4 {
+                margin-bottom: 2px;
+            }
+
             h5 {
-            margin: 0;
+                margin: 0;
             }
 
             h6 {
                 color:#747270;
                 font-weight:normal;
                 margin: 0;
-                }
-
-            h3 {
-                margin-bottom: 0;
             }
 
             ul {
@@ -164,6 +168,13 @@
                 text-decoration:underline;
             }
 
+            .hidden-header {
+                cursor:pointer;
+                text-decoration:underline;
+                margin-right: 0;
+                display: inline;
+            }
+
             .result {
                 margin-bottom: 12px;
                 color:#3d3a37;
@@ -192,7 +203,7 @@
             jQAssistant Report - jQAssistant OpenAPI Plugin</h1>
         <h5>
                         Timestamp:
-            <span class="timeStamp">2026-12-03T10:59:15.279Z</span>
+            <span class="timeStamp">2026-12-11T15:52:57.15Z</span>
         </h5>
         <div>
             <h3>Constraints</h3>
@@ -214,10 +225,12 @@
                     <summary class="success columns-grid">
                         <div>1</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.<project>'." class="rule-name">jqassistant-plugin-maven:GroupId</span>
                         </div>
@@ -231,10 +244,12 @@
                     <summary class="success columns-grid">
                         <div>2</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All Maven projects must define the same groupId as the parent of the plugin project." class="rule-name">jqassistant-plugin-maven:MavenModulesMustUseParentGroupId</span>
                         </div>
@@ -256,10 +271,12 @@
                     <summary class="success columns-grid">
                         <div>3</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="At least one developer must be specified in the &quot;developers&quot; section of the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineDeveloper</span>
                         </div>
@@ -281,10 +298,12 @@
                     <summary class="success columns-grid">
                         <div>4</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="A SCM section having both connection and developerConnection set to &quot;scm:git:https://github.com/jqassistant-plugin/_repository-name_&quot; must be specified in the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineScmSection</span>
                         </div>
@@ -306,10 +325,12 @@
                     <summary class="success columns-grid">
                         <div>5</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The project URL must be defined in the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineUrl</span>
                         </div>
@@ -331,10 +352,12 @@
                     <summary class="success columns-grid">
                         <div>6</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All package names used in a Maven project must start with the groupId." class="rule-name">jqassistant-plugin-package:PackagesMustHaveGroupIdPrefix</span>
                         </div>
@@ -356,10 +379,12 @@
                     <summary class="success columns-grid">
                         <div>7</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Types declaring Neo4j procedures must be registered." class="rule-name">jqassistant-plugin-plugin:Neo4jProceduresMustBeRegistered</span>
                         </div>
@@ -384,10 +409,12 @@
                     <summary class="success columns-grid">
                         <div>8</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Types declaring Neo4j user functions must be registered." class="rule-name">jqassistant-plugin-plugin:Neo4jUserFunctionsMustBeRegistered</span>
                         </div>
@@ -412,10 +439,12 @@
                     <summary class="success columns-grid">
                         <div>9</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All integration test classes must have the name suffix &quot;IT&quot; for being executed using the Maven Failsafe Plugin." class="rule-name">jqassistant-plugin-test:IntegrationTestClassSuffix</span>
                         </div>
@@ -437,10 +466,12 @@
                     <summary class="success columns-grid">
                         <div>10</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>minor</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The jQAssistant XML Plugin descriptor (&quot;/META-INF/jqassistant-plugin.xml&quot;) should provide a &quot;version&quot; attribute for its root element." class="rule-name">jqassistant-plugin-plugin:PluginDescriptorShouldProvideVersion</span>
                         </div>
@@ -478,13 +509,15 @@
                     <div>Concept</div>
                 </div>
                 <details id="java:GeneratedLombokType" class="row-separator">
-                    <summary class="warning columns-grid">
+                    <summary class="success columns-grid">
                         <div>1</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Warning (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#128901;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
-                        <div>minor</div>
-                        <div>0</div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config')." class="rule-name">java:GeneratedLombokType</span>
                         </div>
@@ -497,20 +530,23 @@
                                     <th>GeneratedTypes</th>
                                 </tr>
                                 <tr>
-                                    <td>0</td>
+                                    <td style="background-color:#f0ecdf;">0</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="jqassistant-plugin-plugin:PluginRegistersProcedure" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>1</div>
+                        <div>2</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
             descriptor to the matching Java type." class="rule-name">jqassistant-plugin-plugin:PluginRegistersProcedure</span>
@@ -532,12 +568,14 @@
                 </details>
                 <details id="jqassistant-plugin-plugin:PluginRegistersUserFunction" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>2</div>
+                        <div>3</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
             descriptor to the matching Java type." class="rule-name">jqassistant-plugin-plugin:PluginRegistersUserFunction</span>
@@ -559,12 +597,14 @@
                 </details>
                 <details id="jqassistant-plugin-test:IT" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>3</div>
+                        <div>4</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Adds a label &quot;IntegrationTest&quot; to all non-abstract classes deriving from AbstractPluginIT or AbstractJavaPluginIT." class="rule-name">jqassistant-plugin-test:IT</span>
                         </div>
@@ -582,14 +622,106 @@
                         </table>
                     </div>
                 </details>
-                <details id="junit5:ParameterizedTestMethod" class="row-separator">
+                <details id="junit3:TestClass" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>4</div>
+                        <div>5</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all non-abstract classes extending from junit.framework.TestCase &quot;Test&quot; and &quot;Junit3&quot;." class="rule-name">junit3:TestClass</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit3:TestClass" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all non-abstract classes extending from junit.framework.TestCase "Test" and "Junit3".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit3:TestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>6</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all test methods declared by a test class with &quot;Test&quot; and &quot;Junit3&quot;." class="rule-name">junit3:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit3:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all test methods declared by a test class with "Test" and "Junit3".</pre>
+                        <p> (no result)</p>
+                        <table>
+                            <tr>
+                                <th>Required Concept</th><th>Status</th>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit3:TestClass')">junit3:TestClass</span></td><td><span class="success">success</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </details>
+                <details id="junit4:TestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>7</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.Test&quot;) and labels them with &quot;Test&quot; and
+            &quot;Junit4&quot;." class="rule-name">junit4:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit4:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Finds all test methods (i.e. annotated with "@org.junit.Test") and labels them with "Test" and
+            "Junit4".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit5:NestedTestClass" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>8</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all nested test classes annotated with &quot;@org.junit.jupiter.api.Nested&quot;,
+            independently from the number of tests contained in the method, with
+            &quot;Junit5&quot; and &quot;Nested&quot;." class="rule-name">junit5:NestedTestClass</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit5:NestedTestClass" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all nested test classes annotated with "@org.junit.jupiter.api.Nested",
+            independently from the number of tests contained in the method, with
+            "Junit5" and "Nested".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit5:ParameterizedTestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>9</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.ParameterizedTest&quot;) and
 labels them with &quot;Test&quot;, &quot;Parameterized&quot;, and &quot;Junit5&quot;." class="rule-name">junit5:ParameterizedTestMethod</span>
@@ -603,12 +735,14 @@ labels them with "Test", "Parameterized", and "Junit5".</pre>
                 </details>
                 <details id="junit5:RepeatedTestMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>5</div>
+                        <div>10</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.RepeatedTest&quot;) and
 labels them with &quot;Test&quot;, &quot;Repeated&quot;, and &quot;Junit5&quot;." class="rule-name">junit5:RepeatedTestMethod</span>
@@ -622,12 +756,14 @@ labels them with "Test", "Repeated", and "Junit5".</pre>
                 </details>
                 <details id="junit5:TestTemplateMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>6</div>
+                        <div>11</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all methods annotated by &quot;@org.junit.jupiter.api.TestTemplate&quot;
 with &quot;Junit5&quot;, &quot;Test&quot; and &quot;Template&quot;." class="rule-name">junit5:TestTemplateMethod</span>
@@ -641,12 +777,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="neo4j:Procedure" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>7</div>
+                        <div>12</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all types annotated with &quot;@org.neo4j.procedure.Procedure&quot; with `Neo4j` and `Procedure`." class="rule-name">neo4j:Procedure</span>
                         </div>
@@ -658,12 +796,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="neo4j:UserFunction" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>8</div>
+                        <div>13</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all types annotated with &quot;@org.neo4j.procedure.UserFunction&quot; with `Neo4j` and
             `UserFunction`." class="rule-name">neo4j:UserFunction</span>
@@ -677,12 +817,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="java:GeneratedType" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>9</div>
+                        <div>14</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
-                        <div>minor</div>
-                        <div>0</div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Reports the count of types labeled with `Generated`, grouped by containing artifact." class="rule-name">java:GeneratedType</span>
                         </div>
@@ -695,19 +837,94 @@ with "Junit5", "Test" and "Template".</pre>
                                 <th>Providing Concept</th><th>Status</th>
                             </tr>
                             <tr>
-                                <td><span class="rule-name" onclick="javascript:showResult('java:GeneratedLombokType')">java:GeneratedLombokType</span></td><td><span class="failure">failure</span></td>
+                                <td><span class="rule-name" onclick="javascript:showResult('java:GeneratedLombokType')">java:GeneratedLombokType</span></td><td><span class="success">success</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </details>
+                <details id="java:TestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>15</div>
+                        <div>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">8&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests)." class="rule-name">java:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjava:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests).</pre>
+                        <div class="result">
+                            <table>
+                                <tr>
+                                    <th>Artifact</th><th>TestClass</th><th>TestMethods</th>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ComponentsCountIT</td><td style="background-color:#f0ecdf;">4</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ComponentsIT</td><td style="background-color:#f0ecdf;">20</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ContractIT</td><td style="background-color:#f0ecdf;">4</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.JsonSchemaIT</td><td style="background-color:#f0ecdf;">15</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.OpenAPIScannerPluginIT</td><td style="background-color:#f0ecdf;">12</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.OperationsFromPathsIT</td><td style="background-color:#f0ecdf;">4</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.PathIT</td><td style="background-color:#f0ecdf;">8</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:test-jar:tests:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ResolverIT</td><td style="background-color:#f0ecdf;">3</td>
+                                </tr>
+                            </table>
+                            <p></p>
+                        </div>
+                        <table>
+                            <tr>
+                                <th>Providing Concept</th><th>Status</th>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit3:TestMethod')">junit3:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit4:TestMethod')">junit4:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:TestMethod')">junit5:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:RepeatedTestMethod')">junit5:RepeatedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:ParameterizedTestMethod')">junit5:ParameterizedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:TestTemplateMethod')">junit5:TestTemplateMethod</span></td><td><span class="success">success</span></td>
                             </tr>
                         </table>
                     </div>
                 </details>
                 <details id="jqassistant-plugin-maven:ParentProject" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>10</div>
+                        <div>16</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>1</div>
+                        <div>
+                            <span title="Row Count">1&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all Maven projects which declare &quot;org.jqassistant.plugin:parent&quot; as parent module with &quot;Parent&quot;." class="rule-name">jqassistant-plugin-maven:ParentProject</span>
                         </div>
@@ -720,20 +937,23 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>parent</th>
                                 </tr>
                                 <tr>
-                                    <td>jQAssistant OpenAPI Plugin</td>
+                                    <td style="background-color:#f0ecdf;">jQAssistant OpenAPI Plugin</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="jqassistant-plugin-plugin:PluginDescriptor" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>11</div>
+                        <div>17</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>1</div>
+                        <div>
+                            <span title="Row Count">1&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`." class="rule-name">jqassistant-plugin-plugin:PluginDescriptor</span>
                         </div>
@@ -746,20 +966,23 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>Artifact</th><th>PluginDescriptor</th>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin:jqassistant-openapi-plugin:jar:1.0.0-SNAPSHOT</td><td>/META-INF/jqassistant-plugin.xml</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-openapi-plugin:jar:1.0.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">target/classes/META-INF/jqassistant-plugin.xml</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="junit5:TestClass" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>12</div>
+                        <div>18</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>8</div>
+                        <div>
+                            <span title="Row Count">8&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all classes containing test methods with &quot;Test&quot; and &quot;Junit5&quot;." class="rule-name">junit5:TestClass</span>
                         </div>
@@ -772,30 +995,31 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>TestClass</th><th>TestMethods</th>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.PathTest</td><td>void propertiesTest(), void subPathTest(), void parameterTest(), void serversTest(), void multibeOperationsTest(), void realWorldExampleTest(), void emptyPathTest(), void basicTest()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.OperationsFromPathsIT</td><td style="background-color:#f0ecdf;">void allPathsPresent(), void emptyOperation(), void noFieldsOperation(), void richOperation()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.OpenAPIScannerPluginTest</td><td>void scanEmptyContact(), void scanLicenseWithUrl(), void testExternalDocs(), void scanLicenseWithIdentifier(), void scanEmptyInfo(), void scanWholeContract(), void testServerVariable(), void scanWholeContractTwo(), void scanMetaData(), void scanTags(), void scanRichInfo(), void scanEmptyLicense()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.OpenAPIScannerPluginIT</td><td style="background-color:#f0ecdf;">void scanEmptyContact(), void testExternalDocs(), void scanWholeContract(), void scanEmptyInfo(), void scanTags(), void scanLicenseWithIdentifier(), void scanMetaData(), void scanEmptyLicense(), void scanLicenseWithUrl(), void testServerVariable(), void scanRichInfo(), void scanWholeContractTwo()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.ComponentsTest</td><td>void testRichLinks(), void testCallbacks(), void testEmptyLinkParameters(), void testEmptyRequestBody(), void testResponses(), void testMediaType(), void testEncodings(), void testHeaders(), void testSecuritySchemes(), void testRequestBodies(), void testSchemas(), void testRichParametersWithContent(), void testEmptyParameters(), void testHeaderProperties(), void testLinks(), void testParameterRelation(), void testRichRequestBody(), void testEmptyLink(), void testExamples(), void testRichParametersWithSchema()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ComponentsCountIT</td><td style="background-color:#f0ecdf;">void testRequestBodies(), void testHeaders(), void testExamples(), void testSchemas()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.JsonSchemaTest</td><td>void schemaWithStringTypesTest(), void schemaWithEmptyPropertyTest(), void schemaWithObjectAndAllTypesTest(), void SchemaWithInherentAnyOf(), void schemaWithOtherTypeThenObjectTest(), void schemaWithNumberTypesTest(), void schemaWithIntegerTypesTest(), void SchemaWithInherentOneOf(), void SchemaWithInherentAllOf(), void schemaWithObjectTest(), void schemaWithReferenceTypeTest(), void readyAnySchemaTest(), void schemaWithArraysTest(), void schemaWithNativeTypeTest(), void schemaWithMappingDiscriminatorTest()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ResolverIT</td><td style="background-color:#f0ecdf;">void resolveNonExistingSchema(), void resolveExistingSchema(), void resolveInvalidSchemaReference()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.ResolverTest</td><td>void resolveNonExistingSchema(), void resolveInvalidSchemaReference(), void resolveExistingSchema()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ComponentsIT</td><td style="background-color:#f0ecdf;">void testEncodings(), void testRequestBodies(), void testSchemas(), void testHeaders(), void testHeaderProperties(), void testEmptyRequestBody(), void testEmptyParameters(), void testParameterRelation(), void testMediaType(), void testExamples(), void testRichRequestBody(), void testLinks(), void testEmptyLinkParameters(), void testCallbacks(), void testRichParametersWithContent(), void testResponses(), void testRichLinks(), void testRichParametersWithSchema(), void testSecuritySchemes(), void testEmptyLink()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.ContractIT</td><td>void contractWithEmptyProperties(), void contractWithInfoExtension(), void contractWithOnlyOpenApiVersion(), void richContract()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.JsonSchemaIT</td><td style="background-color:#f0ecdf;">void SchemaWithInherentAllOf(), void schemaWithObjectAndAllTypesTest(), void schemaWithNativeTypeTest(), void schemaWithReferenceTypeTest(), void schemaWithIntegerTypesTest(), void readyAnySchemaTest(), void SchemaWithInherentAnyOf(), void schemaWithStringTypesTest(), void schemaWithObjectTest(), void schemaWithOtherTypeThenObjectTest(), void schemaWithNumberTypesTest(), void SchemaWithInherentOneOf(), void schemaWithArraysTest(), void schemaWithEmptyPropertyTest(), void schemaWithMappingDiscriminatorTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.ComponentsCountTest</td><td>void testHeaders(), void testSchemas(), void testExamples(), void testRequestBodies()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.ContractIT</td><td style="background-color:#f0ecdf;">void richContract(), void contractWithOnlyOpenApiVersion(), void contractWithInfoExtension(), void contractWithEmptyProperties()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.openapi.parser.OperationsFromPathsTest</td><td>void emptyOperation(), void richOperation(), void noFieldsOperation(), void allPathsPresent()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.openapi.parser.PathIT</td><td style="background-color:#f0ecdf;">void realWorldExampleTest(), void propertiesTest(), void serversTest(), void subPathTest(), void multibeOperationsTest(), void parameterTest(), void basicTest(), void emptyPathTest()</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                         <table>
                             <tr>
@@ -811,19 +1035,27 @@ with "Junit5", "Test" and "Template".</pre>
                                 <td><span class="rule-name" onclick="javascript:showResult('junit5:TestTemplateMethod')">junit5:TestTemplateMethod</span></td><td><span class="success">success</span></td>
                             </tr>
                             <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('java:TestMethod')">java:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
                                 <td><span class="rule-name" onclick="javascript:showResult('junit5:RepeatedTestMethod')">junit5:RepeatedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:NestedTestClass')">junit5:NestedTestClass</span></td><td><span class="success">success</span></td>
                             </tr>
                         </table>
                     </div>
                 </details>
                 <details id="junit5:TestMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>13</div>
+                        <div>19</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>70</div>
+                        <div>
+                            <span title="Row Count">70&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.Test&quot;) and
 labels them with &quot;Test&quot; and &quot;Junit5&quot;." class="rule-name">junit5:TestMethod</span>
@@ -838,216 +1070,217 @@ labels them with "Test" and "Junit5".</pre>
                                     <th>Test</th>
                                 </tr>
                                 <tr>
-                                    <td>void testServerVariable()</td>
+                                    <td style="background-color:#f0ecdf;">void testCallbacks()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithNativeTypeTest()</td>
+                                    <td style="background-color:#f0ecdf;">void SchemaWithInherentAllOf()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testParameterRelation()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithStringTypesTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void contractWithEmptyProperties()</td>
+                                    <td style="background-color:#f0ecdf;">void resolveInvalidSchemaReference()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanMetaData()</td>
+                                    <td style="background-color:#f0ecdf;">void richContract()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testSchemas()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithMappingDiscriminatorTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithObjectAndAllTypesTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testExamples()</td>
                                 </tr>
                                 <tr>
-                                    <td>void readyAnySchemaTest()</td>
+                                    <td style="background-color:#f0ecdf;">void parameterTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithMappingDiscriminatorTest()</td>
+                                    <td style="background-color:#f0ecdf;">void scanEmptyContact()</td>
                                 </tr>
                                 <tr>
-                                    <td>void emptyOperation()</td>
+                                    <td style="background-color:#f0ecdf;">void contractWithOnlyOpenApiVersion()</td>
                                 </tr>
                                 <tr>
-                                    <td>void resolveExistingSchema()</td>
+                                    <td style="background-color:#f0ecdf;">void emptyOperation()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testHeaders()</td>
+                                    <td style="background-color:#f0ecdf;">void testEmptyRequestBody()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testSecuritySchemes()</td>
+                                    <td style="background-color:#f0ecdf;">void testRichParametersWithContent()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRichParametersWithContent()</td>
+                                    <td style="background-color:#f0ecdf;">void readyAnySchemaTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRichLinks()</td>
+                                    <td style="background-color:#f0ecdf;">void testRequestBodies()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testHeaderProperties()</td>
+                                    <td style="background-color:#f0ecdf;">void testRichParametersWithSchema()</td>
                                 </tr>
                                 <tr>
-                                    <td>void basicTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testLinks()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanEmptyInfo()</td>
+                                    <td style="background-color:#f0ecdf;">void noFieldsOperation()</td>
                                 </tr>
                                 <tr>
-                                    <td>void contractWithInfoExtension()</td>
+                                    <td style="background-color:#f0ecdf;">void subPathTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void parameterTest()</td>
+                                    <td style="background-color:#f0ecdf;">void scanWholeContract()</td>
                                 </tr>
                                 <tr>
-                                    <td>void SchemaWithInherentOneOf()</td>
+                                    <td style="background-color:#f0ecdf;">void SchemaWithInherentOneOf()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testEncodings()</td>
+                                    <td style="background-color:#f0ecdf;">void testHeaders()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithNumberTypesTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testEmptyLink()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testExamples()</td>
+                                    <td style="background-color:#f0ecdf;">void testServerVariable()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanEmptyContact()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithIntegerTypesTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithObjectTest()</td>
+                                    <td style="background-color:#f0ecdf;">void contractWithEmptyProperties()</td>
                                 </tr>
                                 <tr>
-                                    <td>void serversTest()</td>
+                                    <td style="background-color:#f0ecdf;">void multibeOperationsTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void richOperation()</td>
+                                    <td style="background-color:#f0ecdf;">void resolveExistingSchema()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanEmptyLicense()</td>
+                                    <td style="background-color:#f0ecdf;">void contractWithInfoExtension()</td>
                                 </tr>
                                 <tr>
-                                    <td>void resolveInvalidSchemaReference()</td>
+                                    <td style="background-color:#f0ecdf;">void SchemaWithInherentAnyOf()</td>
                                 </tr>
                                 <tr>
-                                    <td>void propertiesTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testRichLinks()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithStringTypesTest()</td>
+                                    <td style="background-color:#f0ecdf;">void propertiesTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanLicenseWithIdentifier()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithOtherTypeThenObjectTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void resolveNonExistingSchema()</td>
+                                    <td style="background-color:#f0ecdf;">void resolveNonExistingSchema()</td>
                                 </tr>
                                 <tr>
-                                    <td>void richContract()</td>
+                                    <td style="background-color:#f0ecdf;">void testParameterRelation()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithOtherTypeThenObjectTest()</td>
+                                    <td style="background-color:#f0ecdf;">void scanTags()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithIntegerTypesTest()</td>
+                                    <td style="background-color:#f0ecdf;">void scanEmptyLicense()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanWholeContractTwo()</td>
+                                    <td style="background-color:#f0ecdf;">void testRequestBodies()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testExternalDocs()</td>
+                                    <td style="background-color:#f0ecdf;">void scanEmptyInfo()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRichParametersWithSchema()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithEmptyPropertyTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void realWorldExampleTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testExternalDocs()</td>
                                 </tr>
                                 <tr>
-                                    <td>void subPathTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testResponses()</td>
                                 </tr>
                                 <tr>
-                                    <td>void SchemaWithInherentAnyOf()</td>
+                                    <td style="background-color:#f0ecdf;">void testRichRequestBody()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithEmptyPropertyTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testHeaders()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testExamples()</td>
+                                    <td style="background-color:#f0ecdf;">void allPathsPresent()</td>
                                 </tr>
                                 <tr>
-                                    <td>void noFieldsOperation()</td>
+                                    <td style="background-color:#f0ecdf;">void testSecuritySchemes()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testResponses()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithNativeTypeTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void multibeOperationsTest()</td>
+                                    <td style="background-color:#f0ecdf;">void scanWholeContractTwo()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanRichInfo()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithObjectTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void SchemaWithInherentAllOf()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithNumberTypesTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testEmptyParameters()</td>
+                                    <td style="background-color:#f0ecdf;">void testSchemas()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanWholeContract()</td>
+                                    <td style="background-color:#f0ecdf;">void scanRichInfo()</td>
                                 </tr>
                                 <tr>
-                                    <td>void emptyPathTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testHeaderProperties()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testLinks()</td>
+                                    <td style="background-color:#f0ecdf;">void emptyPathTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testEmptyLinkParameters()</td>
+                                    <td style="background-color:#f0ecdf;">void testEmptyParameters()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanTags()</td>
+                                    <td style="background-color:#f0ecdf;">void scanLicenseWithUrl()</td>
                                 </tr>
                                 <tr>
-                                    <td>void contractWithOnlyOpenApiVersion()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithObjectAndAllTypesTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testMediaType()</td>
+                                    <td style="background-color:#f0ecdf;">void richOperation()</td>
                                 </tr>
                                 <tr>
-                                    <td>void scanLicenseWithUrl()</td>
+                                    <td style="background-color:#f0ecdf;">void testEncodings()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithArraysTest()</td>
+                                    <td style="background-color:#f0ecdf;">void testMediaType()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testEmptyRequestBody()</td>
+                                    <td style="background-color:#f0ecdf;">void scanLicenseWithIdentifier()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testEmptyLink()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithArraysTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testCallbacks()</td>
+                                    <td style="background-color:#f0ecdf;">void testEmptyLinkParameters()</td>
                                 </tr>
                                 <tr>
-                                    <td>void schemaWithReferenceTypeTest()</td>
+                                    <td style="background-color:#f0ecdf;">void schemaWithReferenceTypeTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testHeaders()</td>
+                                    <td style="background-color:#f0ecdf;">void testSchemas()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testSchemas()</td>
+                                    <td style="background-color:#f0ecdf;">void realWorldExampleTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRequestBodies()</td>
+                                    <td style="background-color:#f0ecdf;">void serversTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void allPathsPresent()</td>
+                                    <td style="background-color:#f0ecdf;">void basicTest()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRequestBodies()</td>
+                                    <td style="background-color:#f0ecdf;">void scanMetaData()</td>
                                 </tr>
                                 <tr>
-                                    <td>void testRichRequestBody()</td>
+                                    <td style="background-color:#f0ecdf;">void testExamples()</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
