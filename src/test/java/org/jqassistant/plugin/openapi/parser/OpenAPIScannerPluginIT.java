@@ -11,18 +11,18 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.*;
 
-class OpenAPIScannerPluginTest extends AbstractPluginIT {
+class OpenAPIScannerPluginIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
 
     @Test
     void scanMetaData(){
-        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         contract = getScanner().scan(testFile, "/example-metadata.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();
         assertThat(contract).isNotNull();
-        assertThat(contract.getFileName()).isEqualTo("/example-metadata.yaml");
+        assertThat(contract.getFileName()).isEqualTo("/target/test-classes/example-metadata.yaml");
 
         assertThat(contract.getServers()).hasSize(2);
 
@@ -40,7 +40,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void scanRichInfo(){
-        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         contract = getScanner().scan(testFile, "/example-metadata.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();
@@ -61,7 +61,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void scanLicenseWithUrl(){
-        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         contract = getScanner().scan(testFile, "/example-metadata.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();
@@ -76,7 +76,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
      @Test
      void scanLicenseWithIdentifier(){
-         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-components.yaml");
+         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-components.yaml");
          contract = getScanner().scan(testFile, "/example-components.yaml", OpenApiScope.CONTRACT);
 
          store.beginTransaction();
@@ -91,7 +91,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
      @Test
      void scanEmptyInfo(){
-         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-emptyInfo.yaml");
+         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-emptyInfo.yaml");
          contract = getScanner().scan(testFile, "example-emptyInfo.yaml", OpenApiScope.CONTRACT);
 
          store.beginTransaction();
@@ -109,7 +109,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
      @Test
      void scanEmptyLicense(){
-         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-emptyLicense-emptyContact.yaml");
+         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-emptyLicense-emptyContact.yaml");
          contract = getScanner().scan(testFile, "example-emptyLicense-emptyContact.yaml", OpenApiScope.CONTRACT);
 
          store.beginTransaction();
@@ -123,7 +123,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
      @Test
      void scanEmptyContact(){
-         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-emptyLicense-emptyContact.yaml");
+         File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-emptyLicense-emptyContact.yaml");
          contract = getScanner().scan(testFile, "example-emptyLicense-emptyContact.yaml", OpenApiScope.CONTRACT);
 
          store.beginTransaction();
@@ -137,7 +137,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void scanTags(){
-        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File testFile = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         contract = getScanner().scan(testFile, "/example-metadata.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();
@@ -164,7 +164,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void scanWholeContract(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example.yaml");
         try {
             ContractDescriptor contract = getScanner().scan(file, "example.yaml", OpenApiScope.CONTRACT);
             assertThat(contract).isNotNull();
@@ -176,7 +176,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
     //@TestStore(type = TestStore.Type.REMOTE)
     @Test
     void scanWholeContractTwo(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example.yaml");
         try {
             ContractDescriptor contractOne = getScanner().scan(file, "exampleOne.yaml", OpenApiScope.CONTRACT);
             assertThat(contractOne).isNotNull();
@@ -189,7 +189,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void testExternalDocs(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         try {
             contract = getScanner().scan(file, "example-metadata.yaml", OpenApiScope.CONTRACT);
             assertThat(contract).isNotNull();
@@ -219,7 +219,7 @@ class OpenAPIScannerPluginTest extends AbstractPluginIT {
 
     @Test
     void testServerVariable(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-metadata.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-metadata.yaml");
         try {
             contract = getScanner().scan(file, "example-metadata.yaml", OpenApiScope.CONTRACT);
             assertThat(contract).isNotNull();

@@ -18,13 +18,13 @@ import java.util.Set;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-class JsonSchemaTest extends AbstractPluginIT {
+class JsonSchemaIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
 
     @BeforeEach
     void init(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-jsonschema.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-jsonschema.yaml");
         contract = getScanner().scan(file, "/example-jsonschema.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();

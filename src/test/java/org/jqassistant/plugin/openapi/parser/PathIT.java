@@ -15,13 +15,13 @@ import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-class PathTest extends AbstractPluginIT {
+class PathIT extends AbstractPluginIT {
 
-    ContractDescriptor contract;
+    private ContractDescriptor contract;
 
     @BeforeEach
     void init(){
-        File file = new File(getClassesDirectory(OpenAPIScannerPluginTest.class), "example-path.yaml");
+        File file = new File(getClassesDirectory(OpenAPIScannerPluginIT.class), "example-path.yaml");
         contract = getScanner().scan(file, "/example-path.yaml", OpenApiScope.CONTRACT);
 
         store.beginTransaction();
